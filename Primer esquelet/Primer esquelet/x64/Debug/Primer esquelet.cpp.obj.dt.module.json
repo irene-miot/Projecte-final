@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Primer esquelet\\x64\\Debug\\Primer esquelet.obj",
+            "outputs": [
+                "Primer esquelet\\x64\\Debug\\Primer esquelet.cpp.obj.dt.module.json",
+                "Primer esquelet\\x64\\Debug\\Primer esquelet.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
